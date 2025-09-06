@@ -1,0 +1,12 @@
+{
+  "name": "codealpha_e-commerce_store",
+  "version": "1.0.0",
+  "description": "Task 1 for CodeAlpha Internship: A simple e-commerce store.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

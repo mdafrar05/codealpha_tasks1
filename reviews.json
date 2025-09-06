@@ -1,0 +1,5 @@
+[
+    { "id": 1, "productId": 1, "author": "Alex", "rating": 5, "comment": "Absolutely phenomenal sound quality and the noise cancellation is top-tier!" },
+    { "id": 2, "productId": 1, "author": "Maria", "rating": 4, "comment": "Very comfortable for long sessions, though a bit pricey." },
+    { "id": 3, "productId": 2, "author": "David", "rating": 5, "comment": "Looks amazing and the battery lasts for days. 10/10 would recommend." }
+]
